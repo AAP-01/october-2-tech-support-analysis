@@ -27,3 +27,6 @@ Then start describing your problem by typing in the terminal window.
 
 The purpose of this project is to demonstrate and study library classes, such 
 as ArrayList, HashMap, HashSet, and Random.
+
+43. putIfAbsent adds a key/value entry if the key specified doesn't exist
+44. 
